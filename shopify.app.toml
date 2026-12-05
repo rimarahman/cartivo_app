@@ -42,3 +42,8 @@ redirect_urls = [
 url = "/proxy"
 subpath = "cartivo"
 prefix = "apps"
+
+[network_access]
+# Storefront code (theme app extension, app proxy) only calls the store's own domain and Shopify CDN.
+# An empty list declares that no external origins are used. Required from 2026-12-08.
+allowed_sources = []
